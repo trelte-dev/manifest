@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="gh" fetch="https://github.com/" />
+
+  <!-- Platform repos patched for trelte (replace LOS-UL / LineageOS) -->
+  <remove-project name="LineageOS-UL/android_frameworks_base" />
+  <remove-project name="LineageOS-UL/android_hardware_lineage_interfaces" />
+  <remove-project name="LineageOS-UL/android_packages_modules_Connectivity" />
+  <remove-project name="LineageOS/android_lineage-sdk" />
+  <remove-project name="LineageOS/android_packages_apps_Trebuchet" />
+  <remove-project name="LineageOS/android_packages_modules_IntentResolver" />
+
+  <project path="frameworks/base" name="trelte-dev/android_frameworks_base" remote="gh" revision="lineage-21" />
+  <project path="hardware/lineage/interfaces" name="trelte-dev/android_hardware_lineage_interfaces" remote="gh" revision="lineage-21" />
+  <project path="packages/modules/Connectivity" name="trelte-dev/android_packages_modules_Connectivity" remote="gh" revision="lineage-21" />
+  <project path="lineage-sdk" name="trelte-dev/android_lineage-sdk" remote="gh" revision="lineage-21" />
+  <project path="packages/apps/Trebuchet" name="trelte-dev/android_packages_apps_Trebuchet" remote="gh" revision="lineage-21" />
+  <project path="packages/modules/IntentResolver" name="trelte-dev/android_packages_modules_IntentResolver" remote="gh" revision="lineage-21" />
+
+  <!-- Pinned to match LOS-UL frameworks (April 2025 APIs) -->
+  <extend-project name="LineageOS/android_packages_apps_Settings" revision="8a0a1b7673232141f33be4870f02dbe0b0b8e648" upstream="lineage-21.0" />
+  <extend-project name="LineageOS/android_packages_providers_ContactsProvider" revision="249c310fb32f5f0b509c6a4dcc0ef9e82bbb2c72" upstream="lineage-21.0" />
+  <extend-project name="LineageOS/android_packages_services_Mms" revision="399abfb55168f086723bc3c5bf42491f85fd8a21" upstream="lineage-21.0" />
+
+  <!-- Device -->
+  <project path="device/samsung/trelte" name="trelte-dev/android_device_samsung_trelte" remote="gh" revision="lineage-21" />
+  <project path="device/samsung/trelte-common" name="trelte-dev/android_device_samsung_trelte-common" remote="gh" revision="lineage-21" />
+
+  <!-- Kernel -->
+  <project path="kernel/samsung/universal5433" name="trelte-dev/android_kernel_samsung_universal5433" remote="gh" revision="lineage-21" />
+
+  <!-- Vendor -->
+  <project path="vendor/samsung/trelte" name="salih4187/android_vendor_samsung_treltexx" remote="gh" revision="lineage-18.1" />
+  <project path="vendor/samsung/trelte-common" name="trelte-dev/android_vendor_samsung_trelte-common" remote="gh" revision="lineage-21" />
+
+  <!-- Hardware (Exynos 5433) -->
+  <project path="hardware/samsung_slsi/exynos" name="trelte-dev/android_hardware_samsung_slsi_exynos" remote="gh" revision="lineage-21" />
+  <project path="hardware/samsung_slsi/exynos5" name="LineageOS/android_hardware_samsung_slsi_exynos5" remote="gh" revision="lineage-19.1" />
+  <project path="hardware/samsung_slsi/exynos5433" name="trelte-dev/android_hardware_samsung_slsi_exynos5433" remote="gh" revision="lineage-21" />
+  <project path="hardware/samsung_slsi/openmax" name="LineageOS/android_hardware_samsung_slsi_openmax" remote="gh" revision="lineage-19.1" />
+</manifest>
