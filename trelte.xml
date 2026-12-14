@@ -38,4 +38,8 @@
   <project path="hardware/samsung_slsi/exynos5" name="LineageOS/android_hardware_samsung_slsi_exynos5" remote="gh" revision="lineage-19.1" />
   <project path="hardware/samsung_slsi/exynos5433" name="trelte-dev/android_hardware_samsung_slsi_exynos5433" remote="gh" revision="lineage-21" />
   <project path="hardware/samsung_slsi/openmax" name="LineageOS/android_hardware_samsung_slsi_openmax" remote="gh" revision="lineage-19.1" />
+  <remove-project name="LineageOS-UL/android_frameworks_av" />
+  <project path="frameworks/av" name="trelte-dev/android_frameworks_av" remote="gh" revision="lineage-21" />
+  <remove-project name="LineageOS-UL/android_system_core" />
+  <project path="system/core" name="trelte-dev/android_system_core" remote="gh" revision="lineage-21" />
 </manifest>
