@@ -42,4 +42,6 @@
   <project path="frameworks/av" name="trelte-dev/android_frameworks_av" remote="gh" revision="lineage-21" />
   <remove-project name="LineageOS-UL/android_system_core" />
   <project path="system/core" name="trelte-dev/android_system_core" remote="gh" revision="lineage-21" />
+  <remove-project name="LineageOS/android_hardware_samsung" />
+  <project path="hardware/samsung" name="trelte-dev/android_hardware_samsung" remote="gh" revision="lineage-21" />
 </manifest>
