@@ -46,4 +46,7 @@
   <project path="hardware/samsung" name="trelte-dev/android_hardware_samsung" remote="gh" revision="lineage-21" />
   <remove-project name="LineageOS/android_packages_overlays_Lineage" />
   <project path="packages/overlays/Lineage" name="trelte-dev/android_packages_overlays_Lineage" remote="gh" revision="lineage-21" />
+  <remote name="fdroid" fetch="https://gitlab.com/fdroid/" />
+  <project path="packages/apps/F-DroidPrivilegedExtension" name="privileged-extension.git" remote="fdroid" revision="refs/tags/0.2.13" />
+  <project path="vendor/ardent" name="ProjectArdent/android_vendor_ardent" remote="gh" revision="lineage-21" />
 </manifest>
