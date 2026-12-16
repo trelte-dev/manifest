@@ -7,14 +7,12 @@
   <remove-project name="LineageOS-UL/android_hardware_lineage_interfaces" />
   <remove-project name="LineageOS-UL/android_packages_modules_Connectivity" />
   <remove-project name="LineageOS/android_lineage-sdk" />
-  <remove-project name="LineageOS/android_packages_apps_Trebuchet" />
   <remove-project name="LineageOS/android_packages_modules_IntentResolver" />
 
   <project path="frameworks/base" name="trelte-dev/android_frameworks_base" remote="gh" revision="lineage-21" />
   <project path="hardware/lineage/interfaces" name="trelte-dev/android_hardware_lineage_interfaces" remote="gh" revision="lineage-21" />
   <project path="packages/modules/Connectivity" name="trelte-dev/android_packages_modules_Connectivity" remote="gh" revision="lineage-21" />
   <project path="lineage-sdk" name="trelte-dev/android_lineage-sdk" remote="gh" revision="lineage-21" />
-  <project path="packages/apps/Trebuchet" name="trelte-dev/android_packages_apps_Trebuchet" remote="gh" revision="lineage-21" />
   <project path="packages/modules/IntentResolver" name="trelte-dev/android_packages_modules_IntentResolver" remote="gh" revision="lineage-21" />
 
   <!-- Pinned to match LOS-UL frameworks (April 2025 APIs) -->
@@ -51,4 +49,6 @@
   <project path="vendor/ardent" name="ProjectArdent/android_vendor_ardent" remote="gh" revision="lineage-21" />
   <remove-project name="LineageOS/android_packages_apps_Settings" />
   <project path="packages/apps/Settings" name="trelte-dev/android_packages_apps_Settings" remote="gh" revision="lineage-21" />
+  <remove-project name="LineageOS/android_packages_apps_Trebuchet" />
+  <project path="packages/apps/Trebuchet" name="ProjectArdent/android_packages_apps_Trebuchet" remote="gh" revision="lineage-21" />
 </manifest>
