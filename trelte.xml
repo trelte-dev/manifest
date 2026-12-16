@@ -49,4 +49,6 @@
   <remote name="fdroid" fetch="https://gitlab.com/fdroid/" />
   <project path="packages/apps/F-DroidPrivilegedExtension" name="privileged-extension.git" remote="fdroid" revision="refs/tags/0.2.13" />
   <project path="vendor/ardent" name="ProjectArdent/android_vendor_ardent" remote="gh" revision="lineage-21" />
+  <remove-project name="LineageOS/android_packages_apps_Settings" />
+  <project path="packages/apps/Settings" name="trelte-dev/android_packages_apps_Settings" remote="gh" revision="lineage-21" />
 </manifest>
